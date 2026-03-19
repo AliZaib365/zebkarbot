@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-03-16T09:13:04.495Z",
+  "totalProducts": 6,
+  "products": [
+    {
+      "displayName": "Leaf of My Maple Set",
+      "category": "Sets",
+      "color": "Gold",
+      "size": "Adjustable",
+      "price": 3145,
+      "baseImage": "Gather The Light For Me Firefly Chain Parent.webp",
+      "othersImages": [],
+      "units": 1
+    },
+    {
+      "displayName": "Give me Wings to Fly Butterfly Set",
+      "category": "Sets",
+      "color": "Gold",
+      "size": "Adjustable",
+      "price": 3260,
+      "units": 1
+    },
+    {
+      "displayName": "Diamonds All Around Zircon Set",
+      "category": "Sets",
+      "color": "Silver",
+      "size": "Adjustable",
+      "price": 3299,
+       
+        "baseImage": "Diamonds All Around Zircon Set Parent.png",
+        "othersImages": []
+    ,
+      "units": 1
+    },
+    {
+      "displayName": "Flower Like Maple Set",
+      "category": "Sets",
+      "color": "Gold",
+      "size": "Adjustable",
+      "price": 2899,
+      "units": 1
+    },
+    {
+      "displayName": "Drop Away Worries Droplet Set",
+      "category": "Sets",
+      "color": "Gold",
+      "size": "Adjustable",
+      "price": 2330,
+      "units": 1
+    },
+    {
+      "displayName": "Mini Heart Attack Zircon Set",
+      "category": "Sets",
+      "color": "Silver",
+      "size": "Adjustable",
+      "price": 3199,
+      "units": 1
+    }
+  ]
+}

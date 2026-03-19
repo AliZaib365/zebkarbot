@@ -1,0 +1,169 @@
+Product Create API Documentation
+1. API Overview
+
+This API is used to create a new product in the system.
+It supports:
+
+Product basic information
+
+Multiple gallery images
+
+Product manual (PDF)
+
+Multiple colors
+
+Product sizes
+
+Packaging options
+
+The API accepts multipart/form-data because it includes image and file uploads.
+
+2. Endpoint
+POST /api/create-product
+
+Example:
+
+https://yourdomain.com/api/create-product
+3. Request Headers
+Header	Value
+Accept	application/json
+Content-Type	multipart/form-data
+4. Request Body
+
+Body type must be:
+
+form-data
+5. Request Parameters
+Basic Product Fields
+Parameter	Type	Required	Description
+product-title	string	Yes	Product name
+jewellery_type	string	Yes	Type of jewellery
+category_id	integer	Yes	Category ID
+og_price	number	Conditional	Original price
+sale_price	number	No	Discounted price
+stock	number	Yes	Product stock
+material	string	No	Product material
+purity	string	No	Gold purity
+weight	string	No	Product weight
+gemstone	string	No	Gemstone name
+gemstone_weight	string	No	Gemstone weight
+design_code	string	No	Design reference code
+status	integer	Yes	Product status (0=Inactive, 1=Active)
+featured	integer	Yes	Featured product (0=No, 1=Yes)
+occasion	string	No	Occasion
+brand	string	No	Brand name
+short_description	string	No	Short description
+long_description	string	Yes	Detailed description
+SEO Fields
+Parameter	Type	Required
+meta_title	string	No
+meta_description	string	No
+meta_keywords	string	No
+meta_author	string	No
+Media Fields
+Parameter	Type	Required	Description
+main_image	file	Conditional	Main product image
+gallery_images[]	file	No	Product gallery images
+pdf_manual	file	No	Product manual (PDF)
+video_url	string	No	Product video link
+Product Size Fields
+
+Only required if has_sizes = 1
+
+Parameter	Type	Description
+has_sizes	integer	0 or 1
+size_type[]	string	Size type
+size_value[]	string	Size value
+size_stock[]	number	Size stock
+size_price[]	number	Size price
+Multi Color Fields
+
+Only required if enable_multi_color = on
+
+Parameter	Type	Description
+enable_multi_color	string	enable multi color
+color_values[]	string	Color names
+color_main_images[]	file	Image for each color
+Packaging Fields
+
+Only required if packaging_pack = on
+
+Parameter	Type	Description
+packaging_pack	string	Enable packaging
+Enterpackaging[]	string	Packaging name
+Enterstock[]	number	Packaging stock
+Enterprice[]	number	Packaging price
+6. Example Request (Postman)
+Body → form-data
+Key	Value	Type
+product-title	Diamond Ring	Text
+jewellery_type	Ring	Text
+category_id	2	Text
+og_price	12000	Text
+sale_price	11000	Text
+stock	15	Text
+material	Gold	Text
+purity	22K	Text
+weight	12g	Text
+design_code	DR102	Text
+status	1	Text
+featured	1	Text
+long_description	Luxury diamond ring	Text
+has_sizes	0	Text
+main_image	ring.jpg	File
+gallery_images[0]	img1.jpg	File
+gallery_images[1]	img2.jpg	File
+7. Success Response
+
+Status Code
+
+200 OK
+
+Response Body
+
+{
+  "status": "success",
+  "message": "Product created successfully"
+}
+8. Error Responses
+Product Already Exists
+
+Status Code
+
+400 Bad Request
+{
+  "status": "error",
+  "message": "Product already exists"
+}
+Validation Error
+{
+  "status": "error",
+  "message": "The product title is required."
+}
+9. File Upload Limits
+File	Limit
+Images	4 MB
+PDF Manual	10 MB
+
+Supported formats
+
+jpeg
+jpg
+png
+webp
+pdf
+10. Notes for Tester
+
+API accepts multipart/form-data only
+
+Images must be uploaded as file
+
+Array inputs must be sent like:
+
+gallery_images[0]
+gallery_images[1]
+
+For multi-color products:
+
+color_values[0]
+color_main_images[0]

@@ -1,0 +1,83 @@
+[
+    {
+        "baseImage": "I Bloom Like Flower Ring parent.webp",
+        "othersImages": [
+            "I Bloom Like Flower Ring child.webp"
+        ]
+    },
+    {
+        "baseImage": "Give me Wings to Fly Butterfly Set Parent.webp",
+        "othersImages": []
+    },
+    {
+        "baseImage": "Tangle With Me Heart Chain Parent.webp",
+        "othersImages": [
+            "Tangle With Me Heart Chain Child1.webp",
+            "Tangle With Me Heart Chain Child2.webp"
+        ]
+    },
+    {
+        "baseImage": "Diamonds All Around Zircon Set Parent.png",
+        "othersImages": []
+    },
+    {
+        "baseImage": "Let Me Heart You Parent.webp",
+        "othersImages": [
+            "Let Me Heart You Child.webp"
+        ]
+    },
+    {
+        "baseImage": "My Heart's Gone White Necklace Parent.webp",
+        "othersImages": [
+            "My Heart's Gone White Necklace Child.webp"
+        ]
+    },
+    {
+        "baseImage": "I'll Stick To The Chain Pearl Necklace Parent.webp",
+        "othersImages": [
+            "I'll Stick To The Chain Pearl Necklace Child.webp"
+        ]
+    },
+    {
+        "baseImage": "Give Me Some Sunshine Parent.webp",
+        "othersImages": [
+            "Give Me Some Sunshine Child.webp"
+        ]
+    },
+    {
+        "baseImage": "Gather The Light For Me Firefly Chain Parent.webp",
+        "othersImages": [
+            "Gather The Light For Me Firefly Chain Child1.webp"
+        ]
+    },
+    {
+        "baseImage": "Make Me A Flower Ring parent.webp",
+        "othersImages": [
+            "Make Me A Flower RingChild.webp"
+        ]
+    },
+    {
+        "baseImage": "I got Angles Mini Triangle Ring parent.webp",
+        "othersImages": [
+            "I got Angles Mini Triangle Ring child.webp"
+        ]
+    },
+    {
+        "baseImage": "I'm The Star of My Game Mini Star Ring parent.webp",
+        "othersImages": [
+            "I'm The Star of My Game Mini Star Ring child.webp"
+        ]
+    },
+    {
+        "baseImage": "You Can't Enter My Circle Mini Ring parent.webp",
+        "othersImages": [
+            "You Can't Enter My Circle Mini Ring child.webp"
+        ]
+    },
+    {
+        "baseImage": "Infinity Love For Myself Ring parent.webp",
+        "othersImages": [
+            "Infinity Love For Myself Ring child.webp"
+        ]
+    }
+]

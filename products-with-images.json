@@ -1,0 +1,178 @@
+[
+  {
+    "displayName": "I Bloom Like Flower Ring ",
+    "category": "Ring",
+    "color": "Gold",
+    "size": "Adjustable",
+    "price": 895,
+    "baseImage": "I Bloom Like Flower Ring parent.webp",
+    "othersImages": [
+      "I Bloom Like Flower Ring child.webp"
+    ],
+    "units": 2
+  },
+  {
+    "displayName": "Waves of My Ocean Ring",
+    "category": "Ring",
+    "color": "Gold",
+    "size": "Adjustable",
+    "price": 675,
+    "baseImage": null,
+    "othersImages": [],
+    "units": 1
+  },
+  {
+    "displayName": "Make Me A Flower Ring",
+    "category": "Rings",
+    "color": "Gold",
+    "size": "Adjustable",
+    "price": 799,
+    "baseImage": "Make Me A Flower Ring parent.webp",
+    "othersImages": [
+      "Make Me A Flower RingChild.webp"
+    ],
+    "units": 1
+  },
+  {
+    "displayName": "I got Angles Mini Triangle Ring",
+    "category": "Mini Stone rings",
+    "color": "Gold",
+    "size": "Adjustable",
+    "price": 785,
+    "baseImage": "I got Angles Mini Triangle Ring parent.webp",
+    "othersImages": [
+      "I got Angles Mini Triangle Ring child.webp"
+    ],
+    "units": 3
+  },
+  {
+    "displayName": "I'm The Star of My Game Mini Star Ring",
+    "category": "Mini Stone rings",
+    "color": "Gold",
+    "size": "Adjustable",
+    "price": 785,
+    "baseImage": "I'm The Star of My Game Mini Star Ring parent.webp",
+    "othersImages": [
+      "I'm The Star of My Game Mini Star Ring child.webp"
+    ],
+    "units": 3
+  },
+  {
+    "displayName": "You Can't Enter My Circle Mini Ring",
+    "category": "Mini Stone rings",
+    "color": "Gold",
+    "size": "Adjustable",
+    "price": 785,
+    "baseImage": "You Can't Enter My Circle Mini Ring parent.webp",
+    "othersImages": [
+      "You Can't Enter My Circle Mini Ring child.webp"
+    ],
+    "units": 5
+  },
+  {
+    "displayName": "Infinity Love For Myself Ring",
+    "category": "Boxed Rings",
+    "color": "silver",
+    "size": "Adjustable",
+    "price": 899,
+    "baseImage": "Infinity Love For Myself Ring parent.webp",
+    "othersImages": [
+      "Infinity Love For Myself Ring child.webp"
+    ],
+    "units": 2
+  },
+  {
+    "displayName": "The Grace I Carry Ring",
+    "category": "Rings",
+    "color": "Gold",
+    "size": "Adjustable",
+    "price": 975,
+    "baseImage": "The Grace I Carry Ring perant.webp",
+    "othersImages": [
+      "The Grace I Carry Ring child.webp"
+    ],
+    "units": 1
+  },
+  {
+    "displayName": "Maple Maple, My Apple Ring",
+    "category": "Boxed Rings",
+    "color": "silver",
+    "size": "Adjustable",
+    "price": 745,
+    "baseImage": "Maple Maple, My Apple Ring perant.webp",
+    "othersImages": [
+      "Maple Maple, My Apple Ring child.webp"
+    ],
+    "units": 2
+  },
+  {
+    "displayName": "Love That I Carry Along Ring",
+    "category": "Boxed Rings",
+    "color": "silver",
+    "size": "Adjustable",
+    "price": 999,
+    "baseImage": null,
+    "othersImages": [],
+    "units": 2
+  },
+  {
+    "displayName": "I Heart Ring",
+    "category": "Boxed Rings",
+    "color": "silver",
+    "size": "Adjustable",
+    "price": 945,
+    "baseImage": null,
+    "othersImages": [],
+    "units": 2
+  },
+  {
+    "displayName": "Open Up A Little Babe Ring",
+    "category": "Boxed Rings",
+    "color": "silver",
+    "size": "Adjustable",
+    "price": 945,
+    "baseImage": null,
+    "othersImages": [],
+    "units": 2
+  },
+  {
+    "displayName": "Let's Go Round & Round Spiral Ring",
+    "category": "Boxed Rings",
+    "color": "silver",
+    "size": "Adjustable",
+    "price": 795,
+    "baseImage": null,
+    "othersImages": [],
+    "units": 2
+  },
+  {
+    "displayName": "Leaves Around My Flower Ring",
+    "category": "Boxed Rings",
+    "color": "silver",
+    "size": "Adjustable",
+    "price": 795,
+    "baseImage": null,
+    "othersImages": [],
+    "units": 2
+  },
+  {
+    "displayName": "You're in My DNA Ring",
+    "category": "Boxed Rings",
+    "color": "silver",
+    "size": "Adjustable",
+    "price": 845,
+    "baseImage": null,
+    "othersImages": [],
+    "units": 2
+  },
+  {
+    "displayName": "Seven Skies & Seven Hearts",
+    "category": "Boxed Rings",
+    "color": "silver",
+    "size": "Adjustable",
+    "price": 845,
+    "baseImage": null,
+    "othersImages": [],
+    "units": 1
+  }
+]

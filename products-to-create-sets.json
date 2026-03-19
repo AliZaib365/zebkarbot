@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-03-17T08:36:37.576Z",
+  "category": "Sets",
+  "totalProducts": 1,
+  "products": [
+    {
+      "displayName": "Leaf of My Maple Set",
+      "category": "Sets",
+      "color": "Gold",
+      "size": "Adjustable",
+      "price": 3145,
+      "baseImage": "Leaf of My Maple Set Parent .webp",
+      "othersImages": [],
+      "units": 1,
+      "imageMatchCount": 1
+    }
+  ]
+}
